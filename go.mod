@@ -11,11 +11,11 @@ require (
 	github.com/ebitengine/purego v0.11.3
 	github.com/egoist/mygo v0.9.0
 	github.com/fsnotify/fsnotify v1.10.1
-	github.com/getsentry/sentry-go v0.50.0
-	github.com/go-macos/objc v0.11.2
+	github.com/getsentry/sentry-go v0.50.1
+	github.com/go-macos/objc v0.13.0
 	github.com/godbus/dbus/v5 v5.2.4
 	golang.org/x/image v0.47.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
