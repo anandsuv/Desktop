@@ -15,7 +15,7 @@ name='echo-music'
 # The commands in ~/.local/bin that run the app (linux.command), if any,
 # separated by spaces.
 command_names='echomusic'
-version='1.0.0'
+version='1.1.1'
 # Where the manifests of the latest version are, with updates: in the
 # release of the newest tag with the prefix when the repository's releases
 # (api) hold others too.
